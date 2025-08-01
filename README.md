@@ -1,14 +1,14 @@
-# 🛒 Walmart Sales Performance Analysis (SQL Project)
+#  Walmart Sales Performance Analysis (SQL Project)
 
 This project explores the sales performance of Walmart stores across multiple cities using structured SQL queries. It focuses on extracting actionable insights from transactional data, including sales trends, customer behavior, and profit metrics.
 
-## 📌 Project Overview
+##  Project Overview
 
 The dataset contains detailed sales records from Walmart branches, including information about customers, transactions, product categories, revenue, and payment methods. The analysis covers the period from **January to March 2019**.
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - MySQL (or any standard SQL engine)
 - Walmart sales transactional dataset
@@ -16,7 +16,7 @@ The dataset contains detailed sales records from Walmart branches, including inf
 
 ---
 
-## 🧾 Dataset Overview
+##  Dataset Overview
 
 Key Columns:
 - `Invoice ID`, `Customer ID`
@@ -74,18 +74,18 @@ Locations: **Yangon**, **Mandalay**, **Naypyitaw**
 
 ---
 
-## 👤 Author
+##  Author
 
 **Abhi Sharma**  
 SQL Project – Internshala / Personal Portfolio
 
 ---
 
-## 🚀 Status
+##  Status
 
-✔️ Completed  
-📊 Presented with insights and visualizations in PowerPoint
+ Completed  
+ Presented with insights and visualizations in PowerPoint
 
 ---
 
-> 📎 *This project highlights practical SQL analytics skills, customer segmentation, and business intelligence techniques used in retail.*
+>  *This project highlights practical SQL analytics skills, customer segmentation, and business intelligence techniques used in retail.*
