@@ -64,7 +64,7 @@ Locations: **Yangon**, **Mandalay**, **Naypyitaw**
 
 ---
 
-## 📈 Recommendations
+##  Recommendations
 
 - Target promotions based on **customer type**, **location**, and **payment method**
 - Launch loyalty initiatives for **repeat** and **high-spending** customers
